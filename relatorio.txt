@@ -1,0 +1,1 @@
+na aula de hoje vimos como criar e utilizar uma conta Git, usando para subir projetos
